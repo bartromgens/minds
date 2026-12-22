@@ -26,7 +26,7 @@ const spokenDuration = (d: string) => {
 >
   <header class="title-block">
     <h1>Listen</h1>
-    <p class="subtitle">Podcasts about the essay and the story.</p>
+    <p class="subtitle">Podcasts about the ideas on this site.</p>
   </header>
   <p class="notice" role="note">
     <strong>These podcasts are AI-generated.</strong> The voices and the conversation are made by AI from
@@ -43,11 +43,23 @@ const spokenDuration = (d: string) => {
             <time datetime={spokenDuration(p.data.duration)}>{p.data.duration}</time>
             <span class="badge">AI-generated</span>
           </p>
-          <p>{p.data.description}</p>
+          {p.data.description && <p>{p.data.description}</p>}
+          {(p.data.madeWith || p.data.prompt) && (
+            <p class="made-with">
+              Made with {p.data.madeWith ?? 'AI'}
+              {p.data.prompt ? ', from this prompt:' : '.'}
+            </p>
+          )}
+          {p.data.prompt && <blockquote class="prompt">{p.data.prompt}</blockquote>}
           {p.data.audio ? (
-            <audio controls preload="none" src={p.data.audio}>
-              <a href={p.data.audio}>Download the audio</a>
-            </audio>
+            <>
+              <audio controls preload="none" src={p.data.audio}>
+                <a href={p.data.audio}>Download the audio</a>
+              </audio>
+              <p class="download">
+                <a href={p.data.audio} download>Download</a>
+              </p>
+            </>
           ) : (
             <p>
               <a href={p.data.url} rel="noopener">

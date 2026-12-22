@@ -637,6 +637,24 @@ a:hover {
   font-size: 0.75rem;
   letter-spacing: 0.02em;
 }
+.episode .made-with {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+}
+.episode .prompt {
+  margin: 0 0 1rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--rule);
+  color: var(--ink-soft);
+  font-style: italic;
+}
+.episode .download {
+  margin: 0.4rem 0 0;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+}
 .episode audio {
   display: block;
   width: 100%;

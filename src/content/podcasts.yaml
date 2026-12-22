@@ -1,11 +1,15 @@
 # AI-generated podcasts about the essay. The Listen page and its nav link
 # appear only when this list has at least one entry.
 #
-# - id: deep-dive-1              # unique, used as the anchor on the page
-#   title: "A deep dive into Minds All the Way Up"
-#   description: "Two AI hosts discuss the essay."
-#   date: 2027-01-15
-#   duration: "18:42"            # mm:ss or h:mm:ss
-#   audio: /audio/deep-dive-1.mp3   # file in public/audio/, or a direct URL
-#   # url: https://example.com/episode  # instead of audio: an external page
-[]
+# Fields: id (unique, used as the anchor on the page), title, date,
+# duration (mm:ss or h:mm:ss), and either `audio` (a file in public/audio/
+# or a direct URL to an audio file) or `url` (an external page).
+# Optional: description, madeWith (the tool), prompt (what it was asked).
+
+- id: why-space-is-a-cached-skybox
+  title: "Why Space Is a Cached Skybox"
+  madeWith: NotebookLM
+  prompt: "Analyze why our universe appears silent by considering our position inside a simulated cell. Analyze how matter turns into minds, and what this means for reality."
+  date: 2026-12-22
+  duration: "27:06"
+  audio: /audio/why-space-is-a-cached-skybox.m4a

@@ -24,14 +24,17 @@ const story = defineCollection({
 
 // Generated podcasts. Each one has either `audio` (a file in public/ or a
 // direct URL to an audio file, played with the native player) or `url`
-// (an external page). Leave the list empty to hide the Listen page.
+// (an external page). `madeWith` and `prompt` say how it was generated.
+// Leave the list empty to hide the Listen page.
 const podcasts = defineCollection({
   loader: file('src/content/podcasts.yaml'),
   schema: z
     .object({
       id: z.string(),
       title: z.string(),
-      description: z.string(),
+      description: z.string().optional(),
+      madeWith: z.string().optional(),
+      prompt: z.string().optional(),
       date: z.coerce.date(),
       duration: z.string().regex(/^(\d+:)?\d{1,2}:\d{2}$/, 'Use h:mm:ss or mm:ss'),
       audio: z.string().optional(),
