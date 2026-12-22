@@ -1,0 +1,31 @@
+---
+// The only script on the site: applies a theme the reader picked earlier,
+// before the page paints. Without it, the site follows the system setting.
+---
+
+<script is:inline>
+  try {
+    const t = localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+  } catch {}
+  addEventListener('DOMContentLoaded', () => {
+    const b = document.querySelector('.theme-toggle');
+    if (!b) return;
+    const root = document.documentElement;
+    const isDark = () =>
+      root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    const sync = () => {
+      b.setAttribute('aria-pressed', String(isDark()));
+    };
+    b.hidden = false;
+    sync();
+    b.addEventListener('click', () => {
+      root.dataset.theme = isDark() ? 'light' : 'dark';
+      try {
+        localStorage.setItem('theme', root.dataset.theme);
+      } catch {}
+      sync();
+    });
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', sync);
+  });
+</script>

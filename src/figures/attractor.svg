@@ -1,0 +1,80 @@
+<svg class="attractor" viewBox="0 0 600 580" role="img" aria-labelledby="attractor-title attractor-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="attractor-title">The layered attractor</title>
+  <desc id="attractor-desc">A vertical chain of layers. At the bottom is a brute fact. Above it, in order, come complexity, intelligence and experience, each emerging from the one below. At the top is an open question mark: whatever may come after experience. Branches lead from experience to simulations. Inside each simulation the same climb starts again: complexity, intelligence, experience and an open question mark, with a further branch leading on to more simulations.</desc>
+  <defs>
+    <marker id="attractor-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="arrowhead" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="attractor-arrow-small" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path class="arrowhead" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <!-- Main climb -->
+  <g class="climb">
+    <line class="link" x1="170" y1="498" x2="170" y2="456" marker-end="url(#attractor-arrow)"/>
+    <line class="link" x1="170" y1="406" x2="170" y2="366" marker-end="url(#attractor-arrow)"/>
+    <line class="link" x1="170" y1="316" x2="170" y2="276" marker-end="url(#attractor-arrow)"/>
+    <line class="link open" x1="170" y1="226" x2="170" y2="124" marker-end="url(#attractor-arrow)"/>
+
+    <rect class="ground" x="40" y="500" width="260" height="56" rx="6"/>
+    <text class="label ground-label" x="170" y="535">brute fact</text>
+
+    <rect class="node" x="70" y="408" width="200" height="44" rx="22"/>
+    <text class="label" x="170" y="437">complexity</text>
+
+    <rect class="node" x="70" y="318" width="200" height="44" rx="22"/>
+    <text class="label" x="170" y="347">intelligence</text>
+
+    <rect class="node node-accent" x="70" y="228" width="200" height="44" rx="22"/>
+    <text class="label" x="170" y="257">experience</text>
+
+    <circle class="open-top" cx="170" cy="90" r="30"/>
+    <text class="label question" x="170" y="101">?</text>
+  </g>
+
+  <!-- Branches from experience to simulations -->
+  <path class="link branch" d="M270 244 C 315 230, 315 120, 352 112" marker-end="url(#attractor-arrow)"/>
+  <path class="link branch" d="M270 256 C 310 262, 320 276, 352 278" marker-end="url(#attractor-arrow)"/>
+
+  <!-- Simulation A -->
+  <g class="sim" transform="translate(360 48)">
+    <rect class="sim-shadow" x="12" y="-12" width="210" height="130" rx="10"/>
+    <rect class="sim-shadow" x="6" y="-6" width="210" height="130" rx="10"/>
+    <rect class="sim-box" x="0" y="0" width="210" height="130" rx="10"/>
+    <text class="sim-title" x="12" y="-18">simulation</text>
+    <line class="mini-link" x1="28" y1="108" x2="28" y2="36"/>
+    <circle class="mini-dot" cx="28" cy="108" r="5"/>
+    <circle class="mini-dot" cx="28" cy="84" r="5"/>
+    <circle class="mini-dot mini-accent" cx="28" cy="60" r="5"/>
+    <circle class="mini-open" cx="28" cy="30" r="7"/>
+    <text class="mini-label" x="44" y="112">complexity</text>
+    <text class="mini-label" x="44" y="88">intelligence</text>
+    <text class="mini-label" x="44" y="64">experience</text>
+    <text class="mini-label" x="44" y="35">?</text>
+    <path class="link branch" d="M136 60 C 160 60, 168 50, 190 46" marker-end="url(#attractor-arrow-small)"/>
+    <text class="mini-label" x="194" y="50">…</text>
+  </g>
+
+  <!-- Simulation B -->
+  <g class="sim" transform="translate(360 214)">
+    <rect class="sim-shadow" x="12" y="-12" width="210" height="130" rx="10"/>
+    <rect class="sim-shadow" x="6" y="-6" width="210" height="130" rx="10"/>
+    <rect class="sim-box" x="0" y="0" width="210" height="130" rx="10"/>
+    <text class="sim-title" x="12" y="-18">simulation</text>
+    <line class="mini-link" x1="28" y1="108" x2="28" y2="36"/>
+    <circle class="mini-dot" cx="28" cy="108" r="5"/>
+    <circle class="mini-dot" cx="28" cy="84" r="5"/>
+    <circle class="mini-dot mini-accent" cx="28" cy="60" r="5"/>
+    <circle class="mini-open" cx="28" cy="30" r="7"/>
+    <text class="mini-label" x="44" y="112">complexity</text>
+    <text class="mini-label" x="44" y="88">intelligence</text>
+    <text class="mini-label" x="44" y="64">experience</text>
+    <text class="mini-label" x="44" y="35">?</text>
+    <path class="link branch" d="M136 60 C 160 60, 168 50, 190 46" marker-end="url(#attractor-arrow-small)"/>
+    <text class="mini-label" x="194" y="50">…</text>
+  </g>
+
+  <text class="note" x="465" y="400">in each one, the</text>
+  <text class="note" x="465" y="422">climb starts again</text>
+</svg>

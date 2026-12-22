@@ -1,0 +1,62 @@
+---
+// The Listen page exists only when src/content/podcasts.yaml has entries:
+// with an empty list, getStaticPaths returns no paths and no page is built.
+import type { GetStaticPaths } from 'astro';
+import Base from '../layouts/Base.astro';
+import { getPodcasts } from '../podcasts';
+
+export const getStaticPaths = (async () => {
+  const podcasts = await getPodcasts();
+  return podcasts.length ? [{ params: { listen: 'listen' }, props: { podcasts } }] : [];
+}) satisfies GetStaticPaths;
+
+const { podcasts } = Astro.props;
+const dateFormat = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+const spokenDuration = (d: string) => {
+  const parts = d.split(':').map(Number);
+  const [h, m, s] = parts.length === 3 ? parts : [0, ...parts];
+  return `PT${h ? `${h}H` : ''}${m}M${s}S`;
+};
+---
+
+<Base
+  title="Listen"
+  description="AI-generated podcasts about the essay Minds All the Way Up."
+  type="website"
+>
+  <header class="title-block">
+    <h1>Listen</h1>
+    <p class="subtitle">Podcasts about the essay and the story.</p>
+  </header>
+  <p class="notice" role="note">
+    <strong>These podcasts are AI-generated.</strong> The voices and the conversation are made by AI from
+    the texts on this site. They can simplify or get things wrong; the essay itself is the reference.
+  </p>
+  <ol class="episodes" reversed>
+    {
+      podcasts.map((p) => (
+        <li class="episode" id={p.id}>
+          <h2>{p.data.title}</h2>
+          <p class="meta">
+            <time datetime={p.data.date.toISOString().slice(0, 10)}>{dateFormat.format(p.data.date)}</time>
+            <span aria-hidden="true">·</span>
+            <time datetime={spokenDuration(p.data.duration)}>{p.data.duration}</time>
+            <span class="badge">AI-generated</span>
+          </p>
+          <p>{p.data.description}</p>
+          {p.data.audio ? (
+            <audio controls preload="none" src={p.data.audio}>
+              <a href={p.data.audio}>Download the audio</a>
+            </audio>
+          ) : (
+            <p>
+              <a href={p.data.url} rel="noopener">
+                Listen on the external site
+              </a>
+            </p>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+</Base>

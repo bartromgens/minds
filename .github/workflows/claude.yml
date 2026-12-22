@@ -1,0 +1,65 @@
+# When bartromgens adds the label `agent` to an issue, Claude works on it and
+# opens a pull request. Nobody else can start it, and Claude never merges.
+#
+# Requires: the Claude GitHub App installed on this repo, and the repository
+# secret CLAUDE_CODE_OAUTH_TOKEN (from `claude setup-token`) or ANTHROPIC_API_KEY.
+name: Claude agent
+
+on:
+  issues:
+    types: [labeled]
+
+# The GitHub App token that Claude uses gets its own permissions
+# (contents, pull requests, issues). This job's token only needs to check
+# out the repo and request the OIDC token for that exchange.
+permissions:
+  contents: read
+
+concurrency:
+  group: claude-issue-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  claude:
+    # 2451596 is the GitHub user id of bartromgens (ids, unlike logins,
+    # can never be renamed or reused).
+    if: >-
+      github.event.label.name == 'agent' &&
+      github.event.sender.id == 2451596 &&
+      github.actor == 'bartromgens'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      id-token: write # to exchange an OIDC token for the Claude GitHub App token
+    env:
+      ASTRO_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - run: npm ci
+      - uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # Or, with an API key instead:
+          # anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          label_trigger: agent
+          track_progress: true
+          prompt: |
+            Work on issue #${{ github.event.issue.number }} in ${{ github.repository }}.
+            Read the issue and its comments with `gh issue view`. Follow CLAUDE.md.
+            Make the change on your branch, check it with `npm run check`, commit,
+            and open a pull request with `gh pr create` whose body contains
+            "Closes #${{ github.event.issue.number }}".
+            If the issue is unclear, comment on it with your questions and stop.
+            Never merge a pull request.
+          claude_args: |
+            --max-turns 60
+            --allowedTools "Bash(npm run check),Bash(npm run build),Bash(gh issue view:*),Bash(gh pr create:*),Bash(gh pr view:*)"
+            --disallowedTools "Bash(gh pr merge:*),Bash(gh api:*),Bash(git push --force:*),Bash(git push -f:*)"

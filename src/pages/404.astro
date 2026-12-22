@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../../site.config';
+---
+
+<Base title="Page not found" description="This page does not exist." type="website" noindex>
+  <header class="title-block">
+    <h1>Not in this cell</h1>
+    <p class="subtitle">This page does not exist, or not at this level of detail.</p>
+  </header>
+  <p class="prose">
+    <a href="/">Read the essay: {site.title}</a><br />
+    <a href="/the-cached-sky/">Read the story: The Cached Sky</a>
+  </p>
+</Base>

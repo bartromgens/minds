@@ -1,0 +1,11 @@
+# AI-generated podcasts about the essay. The Listen page and its nav link
+# appear only when this list has at least one entry.
+#
+# - id: deep-dive-1              # unique, used as the anchor on the page
+#   title: "A deep dive into Minds All the Way Up"
+#   description: "Two AI hosts discuss the essay."
+#   date: 2027-01-15
+#   duration: "18:42"            # mm:ss or h:mm:ss
+#   audio: /audio/deep-dive-1.mp3   # file in public/audio/, or a direct URL
+#   # url: https://example.com/episode  # instead of audio: an external page
+[]

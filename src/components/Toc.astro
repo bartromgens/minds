@@ -1,0 +1,42 @@
+---
+import type { MarkdownHeading } from 'astro';
+import { site } from '../../site.config';
+
+interface Props {
+  headings: MarkdownHeading[];
+}
+
+// Rendered twice: a sidebar on wide screens and a collapsed block on small
+// ones. CSS hides one of them (display: none), so only one is ever announced.
+const items = Astro.props.headings.filter((h) => h.depth === 2);
+const quick = site.quickLinks.map((l) => ({ ...l, href: l.href.replace(/^\//, '') }));
+---
+
+<nav class="toc toc-side" aria-label="Contents">
+  <p class="toc-title">Contents</p>
+  <ol>
+    {
+      items.map((h) => (
+        <li>
+          <a href={`#${h.slug}`}>{h.text}</a>
+        </li>
+      ))
+    }
+  </ol>
+  <p class="toc-quick">{quick.map((l) => <a href={l.href}>{l.label}</a>)}</p>
+</nav>
+
+<nav class="toc toc-inline" aria-label="Contents">
+  <details>
+    <summary>Contents</summary>
+    <ol>
+      {
+        items.map((h) => (
+          <li>
+            <a href={`#${h.slug}`}>{h.text}</a>
+          </li>
+        ))
+      }
+    </ol>
+  </details>
+</nav>

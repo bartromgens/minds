@@ -1,0 +1,81 @@
+---
+import '@fontsource-variable/source-serif-4/opsz.css';
+import '@fontsource-variable/source-serif-4/opsz-italic.css';
+import '../styles/global.css';
+import Head from '../components/Head.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import { site } from '../../site.config';
+import { hasPodcasts } from '../podcasts';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  type?: 'article' | 'website';
+  noindex?: boolean;
+  /** Wider grid for pages with a table of contents. */
+  wide?: boolean;
+}
+
+const { wide = false, ...head } = Astro.props;
+const showPodcasts = await hasPodcasts();
+const nav = site.nav.filter((n) => !('requires' in n) || showPodcasts);
+const path = Astro.url.pathname;
+const onEssay = path === '/';
+const quick = site.quickLinks.map((l) => ({ ...l, href: onEssay ? l.href.replace(/^\//, '') : l.href }));
+---
+
+<!doctype html>
+<html lang={site.lang}>
+  <head>
+    <Head {...head} />
+    <ThemeScript />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class:list={['site-header', { narrow: !wide }]}>
+      <a class="site-title" href="/">{site.title}</a>
+      <nav class="site-nav" aria-label="Site">
+        <ul>
+          {
+            nav.map((n) => (
+              <li>
+                <a href={n.href} aria-current={path === n.href ? 'page' : undefined}>
+                  {n.label}
+                </a>
+              </li>
+            ))
+          }
+          {
+            quick.map((l) => (
+              <li class="quick">
+                <a href={l.href}>{l.label}</a>
+              </li>
+            ))
+          }
+          <li>
+            <button class="theme-toggle" type="button" aria-pressed="false" hidden>
+              <span class="visually-hidden">Dark theme</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18">
+                <path
+                  d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main" class:list={['main', { wide }]}>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <p>
+        {site.author} · <a href={site.links.discussions}>Discussions</a> · <a href={site.links.repo}>Source</a>
+      </p>
+    </footer>
+  </body>
+</html>

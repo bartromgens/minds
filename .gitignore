@@ -1,0 +1,25 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+
+# environment
+.env
+.env.*
+
+# editors
+.vscode/
+.idea/
+.cursor/
+.DS_Store
+
+# Private drafts and unfinished texts: never commit.
+drafts/
+
+# local-only Claude settings
+.claude/settings.local.json
