@@ -2,6 +2,7 @@
 import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Toc from '../components/Toc.astro';
+import ProseWithNotes from '../components/ProseWithNotes.astro';
 import Discuss from '../components/Discuss.astro';
 import { smartQuotes } from '../typography';
 
@@ -15,7 +16,7 @@ if (!intro && import.meta.env.PROD) {
   throw new Error('The essay intro is missing: write src/content/essay/intro.md.');
 }
 
-const { Content, headings } = await render(essay);
+const { headings } = await render(essay);
 const introRendered = intro ? await render(intro) : null;
 const { title, subtitle, tagline } = essay.data;
 ---
@@ -39,7 +40,7 @@ const { title, subtitle, tagline } = essay.data;
           </p>
         )
       }
-      <Content />
+      <ProseWithNotes html={essay.rendered?.html ?? ''} />
       <Discuss />
     </article>
   </div>

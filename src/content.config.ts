@@ -22,6 +22,24 @@ const story = defineCollection({
   }),
 });
 
+// Short optional notes beside the essay, placed with `<!-- note: name -->`.
+// `more` is the id of the essay heading that says more about it, `wikipedia`
+// the article on the same subject. Give at least one.
+const notes = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/notes' }),
+  schema: z
+    .object({
+      kind: z.enum(['concept', 'question']),
+      title: z.string(),
+      more: z.string().optional(),
+      wikipedia: z
+        .url()
+        .startsWith('https://en.wikipedia.org/wiki/')
+        .optional(),
+    })
+    .refine((n) => n.more || n.wikipedia, { message: 'Give `more`, `wikipedia` or both.' }),
+});
+
 // Generated podcasts. Each one has either `audio` (a file in public/ or a
 // direct URL to an audio file, played with the native player) or `url`
 // (an external page). `madeWith` and `prompt` say how it was generated.
@@ -49,4 +67,4 @@ const podcasts = defineCollection({
     }),
 });
 
-export const collections = { essay, story, podcasts };
+export const collections = { essay, story, notes, podcasts };
