@@ -44,11 +44,13 @@ Within a cell, the laws of physics are the simulation. Everything runs continuou
 
 ## What it explains
 
-**Fine-tuning.** The constants of physics, such as the strength of gravity or the electromagnetic force, fall within a narrow range that allows stars, chemistry and life; change them slightly and nothing complex could exist. In this picture they are not lucky: they are what survived a selection. In base reality, a multiverse does it blindly: minds only arise in the universes whose laws work. In a simulated level, the outer loop does it on purpose, keeping the universes that produce minds. The sharpest case is dark energy. Naive quantum estimates of its value overshoot the measured one by something like 120 orders of magnitude (a 1 followed by 120 zeros), and if it were only slightly larger, galaxies could never have formed. Steven Weinberg used anthropic reasoning (we can only observe values that allow us to exist) in 1987 to predict a small but nonzero value, about a decade before it was measured.
+**Fine-tuning.** The constants of physics, such as the strength of gravity or the electromagnetic force, fall within a narrow range that allows stars, chemistry and life; change them slightly and nothing complex could exist. In this picture they are not lucky: they are what survived a selection. In base reality, a multiverse does it blindly: minds only arise in the universes whose laws work. In a simulated level, the outer loop does it on purpose, keeping the universes that produce minds. The sharpest case is dark energy. Naive quantum estimates of its value overshoot the measured one by something like 120 orders of magnitude (a 1 followed by 120 zeros), and if it were only slightly larger, galaxies could never have formed. Steven Weinberg used anthropic reasoning in 1987: we can only observe values that allow us to exist, which sets an upper limit, and if we are typical observers, the value should not be far below it. About a decade later, a small but nonzero value was measured.
 
 **Fine-tuning at the foundation.** Simulators can only tune once minds exist, so the first climb, in base reality, needs another explanation. I suspect it needs far less tuning than our universe suggests. The attractor does not require our physics, only an arrow of time, selection and computation, and these are cheap. Computation shows up in the simplest rule systems: Conway's Game of Life (1970) and the one-dimensional Rule 110 are universal computers, and von Neumann designed a self-copying automaton in the 1940s. The arrow need not come from a special low-entropy start, as ours does; it can come from the rules themselves, or from a universe whose maximum entropy keeps growing. A foundation could therefore be very simple, and a multiverse of simple rules would hit workable ones often. The real open question is not whether simple rules can compute, but whether some of them also *climb* on their own: Life, run from a random start, settles into static debris, and every computer built in it was designed by people. Whether simple rules can show open-ended evolution is being studied, and it may be the most direct test of the attractor we could run.
 
 **The Fermi paradox.** Our sky is most likely cached scenery, computed at the scale of stars and galaxies. Minds need fine-grained detail to emerge (in our universe, chemistry), so none arise in the coarse backdrop; they emerge only where physics runs at full detail, inside the cell. The silence is expected: other civilizations were never part of this run. Our cosmic earliness is a striking fact, but it does not explain the silence on its own, because within our galaxy we are not early. Earth-like planets in our galaxy are on average about 2 billion years older than Earth, and a few million years' head start is enough to fill a galaxy. If others are part of the run after all, stealth physics and our tiny search sample may still hide them.
+
+The main rival explanation is simpler: minds may just be rare. If even one or two steps of the climb are hard enough, an empty galaxy needs no simulation to explain it. Our own existence is no objection: by the weak anthropic principle (Brandon Carter), we could only ever find ourselves where minds did arise. So the silence alone does not show that we are simulated. But if most minds live in cells with a cached sky, a silent sky is simply the typical view.
 
 **The "wasteful universe".** Calling vast empty space waste assumes we know what the simulator pays for. We know its broad goal, more minds, but not the details of its costs. Emptiness may be necessary (time, stable stars, many trials) or cheap (part of the cached backdrop).
 
@@ -78,7 +80,7 @@ The attractor is speculative. The steps from dissipation to complexity to intell
 
 The simulation part rests on a premise about minds: that some of them, once they reflect, come to value discovery. That is how I experience it, and it fits how science and curiosity have grown. It does not need every mind to share this: a few civilizations that simulate at scale are enough, and other motives, like play or comfort, would also fill simulations with minds.
 
-It also rests on the self-sampling assumption: that I should reason as if I were a random observer among all observers. It is contested and I cannot defend it on its own, but every simulation argument, Bostrom's included, makes the same leap.
+It also rests on the self-sampling assumption: that I should reason as if I were a random observer among all observers. It is contested and I cannot defend it on its own, but every simulation argument, Bostrom's included, makes the same leap. My reading of the silent sky leans on it too, so whoever rejects it should also reject that part.
 
 And simulation theory may partly be the metaphor of our era. Newton's age saw a clockwork universe, the age of steam saw heat death, and the computer age sees computation. Einstein, who died in the first decade of electronic computers, could not have pictured this view; we probably cannot picture the metaphor that comes after it.
 
@@ -93,6 +95,10 @@ It still holds. What counts is not how many civilizations simulate, but how many
 ### Why aren't we in a minimal simulation, with one real mind and everyone else faked?
 
 Faking billions of people convincingly costs as much as running them. And more minds is the point: language, culture, science and AI only arise between many minds. Since the next layer cannot be predicted, capping the number of minds would risk capping the very thing the run is for.
+
+### Couldn't minds simply be rare?
+
+Yes, and that is the simplest rival. But if there are many worlds with different laws, most observers are where minds arise easily. As a random observer, I should expect to be in such a world, which makes rarity a less comfortable answer. It is a bet, not a proof: those worlds have to exist, and minds could also arise easily but rarely spread or last.
 
 ### Why cells, and not a full-fidelity universe?
 
@@ -117,7 +123,8 @@ A full-fidelity universe costs a whole universe, so no simulator could run many.
 - **Computational irreducibility**: for many systems there is no shortcut to the outcome; you have to run them step by step.
 - **Latency budget**: the time available before something has to be ready. The speed of light warns the simulator long before we reach a new region.
 - **Base reality**: the foundation: the bottom level, which is not itself a simulation. Simulations stack up from it, like floors of a tower.
-- **Self-sampling assumption**: reasoning as if you were a random pick among all observers.
+- **Weak anthropic principle**: we can only observe a world that allows observers like us, however rare such worlds are.
+- **Self-sampling assumption**: reasoning as if you were a random pick among all observers. It goes further than the weak anthropic principle: we should expect a world that is typical for observers, not just one that allows them.
 
 ## What it builds on
 
