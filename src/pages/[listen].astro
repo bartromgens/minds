@@ -11,6 +11,11 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { podcasts } = Astro.props;
+// The copy speaks of one podcast or of several, so a single conversation
+// that walks through the essay is not dressed up as a series of episodes.
+const single = podcasts.length === 1;
+const List = single ? 'div' : 'ol';
+const Item = single ? 'article' : 'li';
 const dateFormat = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
 const spokenDuration = (d: string) => {
   const parts = d.split(':').map(Number);
@@ -21,21 +26,26 @@ const spokenDuration = (d: string) => {
 
 <Base
   title="Listen"
-  description="AI-generated podcasts about the essay Minds All the Way Up."
+  description={single
+    ? 'An AI-generated podcast that walks through the essay Minds All the Way Up.'
+    : 'AI-generated podcasts about the essay Minds All the Way Up.'}
   type="website"
 >
   <header class="title-block">
     <h1>Listen</h1>
-    <p class="subtitle">Podcasts about the ideas on this site.</p>
+    <p class="subtitle">
+      {single ? 'A podcast conversation that walks through the essay.' : 'Podcasts about the ideas on this site.'}
+    </p>
   </header>
   <p class="notice" role="note">
-    <strong>These podcasts are AI-generated.</strong> The voices and the conversation are made by AI from
-    the texts on this site. They can simplify or get things wrong; the essay itself is the reference.
+    <strong>{single ? 'This podcast is AI-generated.' : 'These podcasts are AI-generated.'}</strong> The voices
+    and the conversation are made by AI from the texts on this site. {single ? 'It' : 'They'} can simplify or get
+    things wrong; the essay itself is the reference.
   </p>
-  <ol class="episodes" reversed>
+  <List class="episodes" {...(single ? {} : { reversed: true })}>
     {
       podcasts.map((p) => (
-        <li class="episode" id={p.id}>
+        <Item class="episode" id={p.id}>
           <h2>{p.data.title}</h2>
           <p class="meta">
             <time datetime={p.data.date.toISOString().slice(0, 10)}>{dateFormat.format(p.data.date)}</time>
@@ -67,8 +77,8 @@ const spokenDuration = (d: string) => {
               </a>
             </p>
           )}
-        </li>
+        </Item>
       ))
     }
-  </ol>
+  </List>
 </Base>
