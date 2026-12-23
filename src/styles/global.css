@@ -132,15 +132,11 @@ a:hover {
   align-items: baseline;
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
-  max-width: calc(var(--measure) + var(--toc-width) + 3 * var(--gap));
+  max-width: calc(var(--measure) + 2 * var(--gap));
   margin: 0 auto;
   padding: 1.25rem var(--gap) 0;
   font-family: var(--sans);
   font-size: 0.875rem;
-}
-
-.site-header.narrow {
-  max-width: calc(var(--measure) + 2 * var(--gap));
 }
 
 .site-title {
@@ -222,24 +218,30 @@ a:hover {
   padding: 0 var(--gap);
 }
 
+/* Room for the text with a contents column on either side, so the text
+   itself stays centred and the contents hang in the left margin. */
 .main.wide {
-  max-width: calc(var(--measure) + var(--toc-width) + 3 * var(--gap));
+  max-width: calc(var(--measure) + 2 * var(--toc-width) + 4 * var(--gap));
 }
 
 .with-toc {
   display: block;
 }
 
+/* Three columns: contents, text, and an empty mirror of the first. When the
+   window is too narrow for both margins, the right one gives way first and
+   the text moves right rather than under the contents. */
 @media (min-width: 64rem) {
   .with-toc {
     display: grid;
-    grid-template-columns: var(--toc-width) minmax(0, var(--measure));
+    grid-template-columns: minmax(var(--toc-width), 1fr) minmax(0, var(--measure)) minmax(0, 1fr);
     column-gap: var(--gap);
-    justify-content: center;
   }
   .with-toc > .toc-side {
     grid-column: 1;
     grid-row: 1 / span 3;
+    justify-self: end;
+    width: var(--toc-width);
   }
   .with-toc > :not(.toc-side) {
     grid-column: 2;
