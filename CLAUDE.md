@@ -21,6 +21,10 @@ collections. Deployed to GitHub Pages from `main`.
 - `src/content/`: all texts and the podcast list. `src/content.config.ts`: schemas.
 - `src/figures/*.svg`: inline figures, placed in Markdown with
   `<!-- figure: name -->`; captions are in `src/plugins/rehype-figures.mjs`.
+- `src/content/notes/*.md`: short optional notes beside the essay, placed with
+  `<!-- note: name -->` directly above a paragraph. In the right margin on wide
+  screens, a collapsed line under the paragraph on small ones, not printed. Link to Wikipedia where
+  an article fits.
 - `src/styles/global.css`: all styling, light and dark (`light-dark()`), print.
 - `public/og/`: Open Graph images (1200×630 PNG).
 

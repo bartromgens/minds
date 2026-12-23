@@ -1,0 +1,45 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import { smartQuotes } from '../typography';
+
+interface Props {
+  note: CollectionEntry<'notes'>;
+  /** `margin` sits beside the text on wide screens, `inline` is a collapsed line on small ones. */
+  placement: 'margin' | 'inline';
+}
+
+// Rendered once per placement, like the table of contents. CSS hides one of
+// them (display: none), so only one is ever announced.
+const { note, placement } = Astro.props;
+const { Content } = await render(note);
+const title = smartQuotes(note.data.title);
+const label = note.data.kind === 'question' ? 'Question' : 'Concept';
+const { more, wikipedia } = note.data;
+const links = [
+  ...(more ? [{ href: `#${more}`, text: more === 'glossary' ? 'Glossary' : 'Full answer' }] : []),
+  ...(wikipedia ? [{ href: wikipedia, text: 'Wikipedia' }] : []),
+];
+---
+
+{
+  placement === 'margin' ? (
+    <aside class="note note-margin" role="note" aria-label={`${label}: ${title}`}>
+      <p class="note-kind">{label}</p>
+      <p class="note-title">{title}</p>
+      <Content />
+      <p class="note-more">
+        {links.map((l) => <a href={l.href}>{l.text}</a>)}
+      </p>
+    </aside>
+  ) : (
+    <details class="note note-inline">
+      <summary>
+        <span class="note-kind">{label}</span> <span class="note-title">{title}</span>
+      </summary>
+      <Content />
+      <p class="note-more">
+        {links.map((l) => <a href={l.href}>{l.text}</a>)}
+      </p>
+    </details>
+  )
+}

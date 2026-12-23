@@ -1,0 +1,39 @@
+---
+// Renders a text's HTML with its optional notes. In the Markdown, put
+// `<!-- note: name -->` on its own line directly above a paragraph; the note
+// itself is src/content/notes/name.md.
+import { getEntry } from 'astro:content';
+import Note from './Note.astro';
+
+interface Props {
+  html: string;
+}
+
+// Splitting on a capture group gives [html, name, html, name, html, ...].
+const [first, ...rest] = Astro.props.html.split(/<!--\s*note:\s*([a-z0-9-]+)\s*-->/);
+
+const parts = [];
+for (let i = 0; i < rest.length; i += 2) {
+  const name = rest[i];
+  const html = rest[i + 1].trimStart();
+  const note = await getEntry('notes', name);
+  if (!note) throw new Error(`Note "${name}" not found: expected src/content/notes/${name}.md`);
+  const { more } = note.data;
+  if (more && !Astro.props.html.includes(`id="${more}"`)) throw new Error(`Note "${name}": no heading "#${more}".`);
+  if (!html.startsWith('<p>')) throw new Error(`Note "${name}" must be directly above a paragraph.`);
+  const end = html.indexOf('</p>') + '</p>'.length;
+  parts.push({ note, paragraph: html.slice(0, end), after: html.slice(end) });
+}
+---
+
+<Fragment set:html={first} />
+{
+  parts.map(({ note, paragraph, after }) => (
+    <>
+      <Note note={note} placement="margin" />
+      <Fragment set:html={paragraph} />
+      <Note note={note} placement="inline" />
+      <Fragment set:html={after} />
+    </>
+  ))
+}

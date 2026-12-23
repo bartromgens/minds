@@ -435,6 +435,72 @@ a:hover {
   font-weight: 550;
 }
 
+/* ---------- Notes ---------- */
+
+/* Optional asides to the essay: in the empty right margin when it is wide
+   enough, otherwise a collapsed line under the paragraph. */
+.note {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.prose .note p {
+  margin: 0 0 0.5rem;
+}
+.prose .note p:last-child {
+  margin-bottom: 0;
+}
+.note-kind {
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+}
+.note-title {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+.note-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+}
+.note-margin {
+  display: none;
+}
+.note-inline {
+  margin: 0 0 1.4rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--rule);
+}
+.note-inline summary {
+  padding: 0.35rem 0;
+  cursor: pointer;
+}
+.note-inline .note-kind {
+  margin-right: 0.35em;
+}
+
+@media (min-width: 76rem) {
+  .note-inline {
+    display: none;
+  }
+  .note-margin {
+    --note-width: 12.5rem;
+    display: block;
+    float: right;
+    clear: right;
+    width: var(--note-width);
+    margin: 0.4rem calc(-1 * (var(--note-width) + var(--gap))) 1.5rem 0;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--rule);
+  }
+  .prose .note-margin .note-kind {
+    margin-bottom: 0;
+  }
+}
+
 /* ---------- Figure ---------- */
 
 .figure {
@@ -694,6 +760,7 @@ a:hover {
   .skip,
   .anchor,
   .discuss,
+  .note,
   .theme-toggle,
   .notice.dev {
     display: none !important;
