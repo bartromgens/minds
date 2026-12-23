@@ -4,4 +4,4 @@ In November 2026 I went for a hike in the woods and spent a few hours thinking a
 
 This is that picture. I can’t prove it, and I’m not attached to it as a belief. It is a structure I enjoy thinking with.
 
-So please poke holes in it. The three places I would push hardest are the step from intelligence to experience, free will, and the assumption that I am a typical observer. If you find a contradiction, or something we observe that doesn’t fit, I’d love to hear it.
+So please poke holes in it. The four places I would push hardest are whether matter really tends toward intelligence, whether intelligence leads to experience, whether minds would really build simulations full of other minds, and whether I am a typical observer. If you find a contradiction, or something we observe that doesn’t fit, I’d love to hear it.
