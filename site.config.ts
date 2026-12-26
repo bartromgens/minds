@@ -15,6 +15,7 @@ export const site = {
   links: {
     repo: `https://github.com/${repo}`,
     discussions: `https://github.com/${repo}/discussions`,
+    author: 'https://www.linkedin.com/in/bart-r%C3%B6mgens-b7a19314/',
   },
   // Top navigation. `listen` is shown only when there are podcasts.
   nav: [

@@ -74,7 +74,7 @@ const quick = site.quickLinks.map((l) => ({ ...l, href: onEssay ? l.href.replace
     </main>
     <footer class="site-footer">
       <p>
-        {site.author} · <a href={site.links.discussions}>Discussions</a> · <a href={site.links.repo}>Source</a>
+        <a href={site.links.author} rel="author">{site.author}</a> · <a href={site.links.discussions}>Discussions</a> · <a href={site.links.repo}>Source</a>
       </p>
     </footer>
   </body>
