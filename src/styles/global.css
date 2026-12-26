@@ -276,6 +276,24 @@ a:hover {
   letter-spacing: 0.08em;
 }
 
+/* Illustration at the top of the essay. */
+.hero {
+  margin: 2rem 0 0;
+}
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.hero figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  text-align: right;
+}
+
 /* ---------- Table of contents ---------- */
 
 .toc {
@@ -768,6 +786,7 @@ a:hover {
   .anchor,
   .discuss,
   .note,
+  .hero,
   .theme-toggle,
   .notice.dev {
     display: none !important;
