@@ -8,4 +8,4 @@ In November 2026 I took that question on a hike in the woods and spent a few hou
 
 This is that picture. It doesn’t resolve the conflict: something still exists without a reason, and my disbelief is still there. I can’t prove the picture either, and I’m not attached to it as a belief. It is a structure I enjoy thinking with.
 
-So please poke holes in it. The five places I would push hardest are whether something very simple could really climb all the way to minds, whether matter really tends toward intelligence, whether intelligence leads to experience, whether minds would really build simulations full of other minds, and whether I am a typical observer. If you find a contradiction, or something we observe that doesn’t fit, I’d love to hear it.
+The short version: I think matter tends to climb toward minds, that minds build worlds with more minds in them, and that we are probably in one of those worlds. That would explain why the laws of physics seem made for life, and why the sky is silent. The essay takes this one step at a time; questions, terms and sources are in the appendix.

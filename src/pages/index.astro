@@ -19,6 +19,11 @@ if (!intro && import.meta.env.PROD) {
 const { headings } = await render(essay);
 const introRendered = intro ? await render(intro) : null;
 const { title, subtitle, tagline } = essay.data;
+
+// The invitation to discuss closes the essay itself, so it goes before the appendix.
+const html = essay.rendered?.html ?? '';
+const appendixStart = html.indexOf('<h2 id="appendix"');
+if (appendixStart === -1) throw new Error('essay.md has no "## Appendix" heading.');
 ---
 
 <Base description={subtitle} wide>
@@ -40,8 +45,9 @@ const { title, subtitle, tagline } = essay.data;
           </p>
         )
       }
-      <ProseWithNotes html={essay.rendered?.html ?? ''} />
+      <ProseWithNotes html={html.slice(0, appendixStart)} fullHtml={html} />
       <Discuss />
+      <ProseWithNotes html={html.slice(appendixStart)} fullHtml={html} />
     </article>
   </div>
 </Base>

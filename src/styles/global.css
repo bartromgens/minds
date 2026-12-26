@@ -364,7 +364,8 @@ a:hover {
   text-wrap: pretty;
 }
 .prose h2,
-.prose h3 {
+.prose h3,
+.prose h4 {
   position: relative;
   text-wrap: balance;
 }
@@ -378,6 +379,12 @@ a:hover {
 .prose h3 {
   margin: 2.2rem 0 0.6rem;
   font-size: 1.12em;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.prose h4 {
+  margin: 1.8rem 0 0.5rem;
+  font-size: 1.05em;
   font-weight: 600;
   line-height: 1.35;
 }
@@ -430,7 +437,7 @@ a:hover {
 }
 
 /* Questions and answers */
-#questions-and-answers ~ h3 {
+#questions-and-answers ~ h4 {
   font-style: italic;
   font-weight: 550;
 }
@@ -782,7 +789,8 @@ a:hover {
     word-break: break-all;
   }
   .prose h2,
-  .prose h3 {
+  .prose h3,
+  .prose h4 {
     break-after: avoid;
   }
   .figure,

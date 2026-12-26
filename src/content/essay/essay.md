@@ -4,17 +4,15 @@ subtitle: "Why reality leans toward minds, why we're probably simulated, and why
 tagline: "A personal memo."
 ---
 
-## The idea in brief
+## The climb toward minds
 
-At the bottom there is no reason. Reality simply exists, as a brute fact, most likely as a multiverse. Unlike the turtles of the old story, which go all the way down, this picture has a bottom; what goes on forever, if anything, is the climb. But I think reality has a direction. In any reality, with any laws, in which energy flows, selection happens and computation is possible, matter will tend toward minds. It is slowly pulled through a chain of layers: complexity, intelligence, experience. By a mind I mean a system that builds a model of its world and uses it to predict and act. Minds arrive with intelligence, and a mind can exist without feeling anything; experience comes when it also models itself. Purpose emerges in the last of these, once minds reflect on what they feel.
+At the bottom there is no reason. Reality simply exists, as a brute fact, most likely as a multiverse. Unlike the turtles of the old story, which go all the way down, this picture has a bottom; what goes on forever, if anything, is the climb.
 
-Minds that value discovery build simulations, and simulations can hold vast numbers of minds, so most minds, probably including us, live inside one. The simulators are minds with goals, so they optimize, but nobody designed the tower of simulation levels as a whole. Inside each simulation the climb starts again. This explains why the laws of physics look fine-tuned for life, since minds only arise, and simulations are only kept, where the laws work. It also explains why the sky is silent: we live in a cell, the small region a simulation runs at full detail, and the universe beyond it is most likely a backdrop computed only at the scale of stars and galaxies, too coarse for minds to emerge.
+But I think reality has a direction. Wherever energy flows through matter, the matter tends to organize itself, step by step, toward minds. That pull is what I call the attractor, and it is the heart of my bet: a bet on a trajectory, not on an origin. Where it all came from stays open. The brute fact at the foundation is unexplained, and if we are simulated, that only moves the question one level down. The trajectory is also the part of the picture that can partly be tested, at least within our own universe, by studying whether complexity and intelligence really do tend to emerge and grow.
+
+By a mind I mean a system that builds a model of its world and uses it to predict and act. Minds arrive with intelligence, and a mind can exist without feeling anything; experience comes when it also models itself.
 
 <!-- figure: attractor -->
-
-## The attractor
-
-Wherever energy flows through matter, the matter tends to organize itself, step by step, toward minds. That pull is what I call the attractor, and it is the heart of my bet: a bet on a trajectory, not on an origin. Where it all came from stays open. The brute fact at the foundation is unexplained, and if we are simulated, that only moves the question one level down. The trajectory is also the part of the picture that can partly be tested, at least within our own universe, by studying whether complexity and intelligence really do tend to emerge and grow.
 
 <!-- note: assembly-theory -->
 
@@ -28,9 +26,7 @@ The load-bearing assumption is the link from intelligence to experience: that su
 
 <!-- note: illusionism -->
 
-I lean toward illusionism (Dennett, Frankish, Graziano), which makes this link easier to defend. On that view, experience is not an extra, mysterious ingredient. It is a mind's simplified model of its own processing, the way a desktop folder icon stands in for voltages and bits. The model presents itself as an inner glow, and nothing in the system checks it against the machinery. Nobody watches the show; the self-model simply shapes what the system believes and says. Experience, then, is the layer where a mind starts modelling itself: something that can be built and tested, not a mystery to wave at. That also means AI could reach this layer. What people usually call consciousness is, in this picture, the experience layer: a mind modelling itself.
-
-This turns the live test into something checkable. How convincingly an AI *says* it experiences proves little, since it learned that language from us. What matters is whether its self-reports track what is actually happening inside it, and interpretability research can check that from the outside. If illusionism is right, AI self-reports should increasingly match their internal states as models get better at modelling themselves. If they never do, however capable the models become, that counts against the link from intelligence to experience.
+I lean toward illusionism (Dennett, Frankish, Graziano), which makes this link easier to defend. On that view, experience is not an extra, mysterious ingredient. It is a mind's simplified model of its own processing, the way a desktop folder icon stands in for voltages and bits. Experience, then, is the layer where a mind starts modelling itself, which also means AI could reach it. The [appendix](#can-experience-really-come-from-computation) says more, including how this could be tested.
 
 <!-- note: major-transitions -->
 
@@ -38,7 +34,7 @@ The chain may not end with experience. From inside one layer, the next cannot be
 
 It is a patient attractor. On Earth, life appeared quickly, but some higher steps, like complex life and language, happened only once, and getting to us took about 4 billion years. So the pull seems strong at the lower layers and weaker higher up. But an attractor does not need to be fast. The universe is about 14 billion years old, while stars should keep forming for something like 1 to 100 trillion years. In cosmic terms, we are very, very early, and even a weak pull has almost all of cosmic time still ahead of it.
 
-## Simulations
+## Why we are probably simulated
 
 <!-- note: landauers-principle -->
 
@@ -50,6 +46,8 @@ This is where I part ways with Kurzweil. For him, the destination is horizontal:
 
 Because simulations can hold vast numbers of minds, most minds end up inside one, and that is why I think we are probably simulated. This turns Nick Bostrom's simulation argument (if civilizations can run many simulated minds, most minds are probably simulated) from a standalone assumption into something the picture predicts. This argument cannot depend on our particular physics: if we are simulated, our laws were chosen by a simulator and say nothing certain about base reality. That is why the attractor has to hold under any laws that allow energy flow, selection and computation; fine-tuning is about how rare such laws are. Only then can the climb repeat at every level.
 
+## How a simulation would be built
+
 <!-- note: why-cells -->
 
 How would a simulator build this? The way an engineer would. Simulators are minds with goals, and any finite mind with a goal optimizes, because savings mean more runs and more minds. An expensive outer loop varies the laws of physics. When a universe looks promising, cheaper inner loops zoom in on galaxies and star systems and run vast numbers of variations, with the larger scales computed once and cached, like the skybox in a video game. Each inner run is a cell: a region such as a star system, simulated at full detail, inside a cached sky. Faithfully simulating stars and galaxies would cost far more than the minds among them, so caching the sky frees compute for many more minds. Nobody designs the tower as a whole: each level only spends its own budget, and the resources of base reality are simply a brute fact.
@@ -60,11 +58,7 @@ Within a cell, the laws of physics are the simulation. Everything runs continuou
 
 ## What it explains
 
-**Fine-tuning.** The constants of physics, such as the strength of gravity or the electromagnetic force, fall within a narrow range that allows stars, chemistry and life; change them slightly and nothing complex could exist. In this picture they are not lucky: they are what survived a selection. In base reality, a multiverse does it blindly: minds only arise in the universes whose laws work. In a simulated level, the outer loop does it on purpose, keeping the universes that produce minds. The sharpest case is dark energy. Naive quantum estimates of its value overshoot the measured one by something like 120 orders of magnitude (a 1 followed by 120 zeros), and if it were only slightly larger, galaxies could never have formed. Steven Weinberg used anthropic reasoning in 1987: we can only observe values that allow us to exist, which sets an upper limit, and if we are typical observers, the value should not be far below it. About a decade later, a small but nonzero value was measured.
-
-<!-- note: game-of-life -->
-
-**Fine-tuning at the foundation.** Simulators can only tune once minds exist, so the first climb, in base reality, needs another explanation. I suspect it needs far less tuning than our universe suggests. The attractor does not require our physics, only an arrow of time, selection and computation, and these are cheap. Computation shows up in the simplest rule systems: Conway's Game of Life (1970) and the one-dimensional Rule 110 are universal computers, and von Neumann designed a self-copying automaton in the 1940s. The arrow need not come from a special low-entropy start, as ours does; it can come from the rules themselves, or from a universe whose maximum entropy keeps growing. A foundation could therefore be very simple, and a multiverse of simple rules would hit workable ones often. The real open question is not whether simple rules can compute, but whether some of them also *climb* on their own: Life, run from a random start, settles into static debris, and every computer built in it was designed by people. Whether simple rules can show open-ended evolution is being studied, and it may be the most direct test of the attractor we could run.
+**Fine-tuning.** The constants of physics, such as the strength of gravity or the electromagnetic force, fall within a narrow range that allows stars, chemistry and life; change them slightly and nothing complex could exist. In this picture they are not lucky: they are what survived a selection. In base reality, a multiverse does it blindly: minds only arise in the universes whose laws work. In a simulated level, the outer loop does it on purpose, keeping the universes that produce minds. The sharpest case is dark energy. Naive quantum estimates of its value overshoot the measured one by something like 120 orders of magnitude (a 1 followed by 120 zeros), and if it were only slightly larger, galaxies could never have formed. Steven Weinberg used anthropic reasoning in 1987: we can only observe values that allow us to exist, which sets an upper limit, and if we are typical observers, the value should not be far below it. About a decade later, a small but nonzero value was measured. The first climb, in base reality, needs another explanation, which I give in the [appendix](#does-the-foundation-need-fine-tuning-too).
 
 <!-- note: fermi-paradox -->
 
@@ -72,17 +66,7 @@ Within a cell, the laws of physics are the simulation. Everything runs continuou
 
 <!-- note: minds-simply-rare -->
 
-The main rival explanation is simpler: minds may just be rare. If even one or two steps of the climb are hard enough, an empty galaxy needs no simulation to explain it. Our own existence is no objection: by the weak anthropic principle (Brandon Carter), we could only ever find ourselves where minds did arise. So the silence alone does not show that we are simulated. But if most minds live in cells with a cached sky, a silent sky is simply the typical view.
-
-**The "wasteful universe".** Calling vast empty space waste assumes we know what the simulator pays for. We know its broad goal, more minds, but not the details of its costs. Emptiness may be necessary (time, stable stars, many trials) or cheap (part of the cached backdrop).
-
-**Brute fact versus purpose.** I hold both, and at the cosmic level they conflict. Layering resolves it: the base of reality has no purpose, but purpose is real higher up. It emerges from minds, at any level of simulation, and depends neither on a simulator's intent nor on anything built into the bottom.
-
-<!-- note: panpsychism -->
-
-**Consciousness versus materialism.** The picture is compatible with materialism: experience emerges from organized information processing, independent of substrate. Panpsychism adds little for me, since it is either materialism by another name or dualism in disguise.
-
-**Free will.** I find it impossible to define, and at the bottom there is only physics, determined or random. But like purpose, free will need not be baked in to be real: it may emerge at the level of minds, as the experience of choosing. Whether that counts as free will is a question I would love to argue about.
+The main rival explanation is simpler: minds may just be rare. The silence alone does not show that we are simulated. But if most minds live in cells with a cached sky, a silent sky is simply the typical view.
 
 ## What follows
 
@@ -112,25 +96,67 @@ And simulation theory may partly be the metaphor of our era. Newton's age saw a 
 
 Open questions remain: what base reality is, and why intelligence ends up valuing experience. It is a way of reasoning I like, not a belief I hold strongly.
 
-## Questions and answers
+## Summary
 
-### What if only a few civilizations ever build simulations?
+At the bottom there is no reason. Reality simply exists, as a brute fact, most likely as a multiverse. But I think reality has a direction. In any reality, with any laws, in which energy flows, selection happens and computation is possible, matter will tend toward minds. It is slowly pulled through a chain of layers: complexity, intelligence, experience. Purpose emerges in the last of these, once minds reflect on what they feel.
+
+Minds that value discovery build simulations, and simulations can hold vast numbers of minds, so most minds, probably including us, live inside one. The simulators are minds with goals, so they optimize, but nobody designed the tower of simulation levels as a whole. Inside each simulation the climb starts again.
+
+This explains why the laws of physics look fine-tuned for life, since minds only arise, and simulations are only kept, where the laws work. It also explains why the sky is silent: we live in a cell, and the universe beyond it is most likely a backdrop, too coarse for minds to emerge.
+
+Please poke holes in it. The five places I would push hardest are whether something very simple could really climb all the way to minds, whether matter really tends toward intelligence, whether intelligence leads to experience, whether minds would really build simulations full of other minds, and whether I am a typical observer. If you find a contradiction, or something we observe that doesn't fit, I'd love to hear it.
+
+## Appendix
+
+### Questions and answers
+
+#### What if only a few civilizations ever build simulations?
 
 It still holds. What counts is not how many civilizations simulate, but how many minds their simulations contain. One civilization in a million running billions of simulations is enough.
 
-### Why aren't we in a minimal simulation, with one real mind and everyone else faked?
+#### Why aren't we in a minimal simulation, with one real mind and everyone else faked?
 
 Faking billions of people convincingly costs as much as running them. And more minds is the point: language, culture, science and AI only arise between many minds. Since the next layer cannot be predicted, capping the number of minds would risk capping the very thing the run is for.
 
-### Couldn't minds simply be rare?
+#### Couldn't minds simply be rare?
 
-Yes, and that is the simplest rival. But if there are many worlds with different laws, most observers are where minds arise easily. As a random observer, I should expect to be in such a world, which makes rarity a less comfortable answer. It is a bet, not a proof: those worlds have to exist, and minds could also arise easily but rarely spread or last.
+Yes, and that is the simplest rival. If even one or two steps of the climb are hard enough, an empty galaxy needs no simulation to explain it. Our own existence is no objection: by the weak anthropic principle (Brandon Carter), we could only ever find ourselves where minds did arise. But if there are many worlds with different laws, most observers are where minds arise easily. As a random observer, I should expect to be in such a world, which makes rarity a less comfortable answer. It is a bet, not a proof: those worlds have to exist, and minds could also arise easily but rarely spread or last.
 
-### Why cells, and not a full-fidelity universe?
+#### Why cells, and not a full-fidelity universe?
 
 A full-fidelity universe costs a whole universe, so no simulator could run many. Any finite simulator with a goal optimizes, and saving by scale beats saving by observer: full detail where minds can arise, a cached backdrop elsewhere, and no world that vanishes when nobody looks. Only infinite resources would remove the need, and infinity is implausible and breaks probability counting (the measure problem). Exponential growth in computing, as Kurzweil expects, makes the budget bigger, but Seth Lloyd's physical limits on computation still apply.
 
-## Glossary
+#### Does the foundation need fine-tuning too?
+
+<!-- note: game-of-life -->
+
+Simulators can only tune once minds exist, so the first climb, in base reality, needs another explanation. I suspect it needs far less tuning than our universe suggests. The attractor does not require our physics, only an arrow of time, selection and computation, and these are cheap. Computation shows up in the simplest rule systems: Conway's Game of Life (1970) and the one-dimensional Rule 110 are universal computers, and von Neumann designed a self-copying automaton in the 1940s. The arrow need not come from a special low-entropy start, as ours does; it can come from the rules themselves, or from a universe whose maximum entropy keeps growing. A foundation could therefore be very simple, and a multiverse of simple rules would hit workable ones often. The real open question is not whether simple rules can compute, but whether some of them also *climb* on their own: Life, run from a random start, settles into static debris, and every computer built in it was designed by people. Whether simple rules can show open-ended evolution is being studied, and it may be the most direct test of the attractor we could run.
+
+#### Isn't all that empty space a waste?
+
+Calling vast empty space waste assumes we know what the simulator pays for. We know its broad goal, more minds, but not the details of its costs. Emptiness may be necessary (time, stable stars, many trials) or cheap (part of the cached backdrop).
+
+#### Can experience really come from computation?
+
+I think so, if illusionism is right. A mind's model of its own processing presents itself as an inner glow, and nothing in the system checks it against the machinery. Nobody watches the show; the self-model simply shapes what the system believes and says. That makes experience something that can be built and tested, not a mystery to wave at. What people usually call consciousness is, in this picture, the experience layer: a mind modelling itself.
+
+It also turns AI into a test we can check. How convincingly an AI *says* it experiences proves little, since it learned that language from us. What matters is whether its self-reports track what is actually happening inside it, and interpretability research can check that from the outside. If illusionism is right, AI self-reports should increasingly match their internal states as models get better at modelling themselves. If they never do, however capable the models become, that counts against the link from intelligence to experience.
+
+#### Is this compatible with materialism?
+
+<!-- note: panpsychism -->
+
+The picture is compatible with materialism: experience emerges from organized information processing, independent of substrate. Panpsychism adds little for me, since it is either materialism by another name or dualism in disguise.
+
+#### How can reality be a brute fact and still have purpose?
+
+I hold both, and at the cosmic level they conflict. Layering resolves it: the base of reality has no purpose, but purpose is real higher up. It emerges from minds, at any level of simulation, and depends neither on a simulator's intent nor on anything built into the bottom.
+
+#### Is there free will?
+
+I find it impossible to define, and at the bottom there is only physics, determined or random. But like purpose, free will need not be baked in to be real: it may emerge at the level of minds, as the experience of choosing. Whether that counts as free will is a question I would love to argue about.
+
+### Glossary
 
 - **Mind**: a system that builds a model of its world and uses it to predict and act. It need not feel anything; experience comes when it also models itself.
 - **Consciousness**: not one thing but several, each arriving at a different step of the climb. Access consciousness (information available for reasoning and action) comes with any mind. Phenomenal consciousness (there is something it is like to be you) is the experience layer, which on the illusionist view is a mind modelling itself. Reflective self-awareness is where purpose emerges. Wakefulness is a state a mind can be in, not a layer.
@@ -152,7 +178,7 @@ A full-fidelity universe costs a whole universe, so no simulator could run many.
 - **Weak anthropic principle**: we can only observe a world that allows observers like us, however rare such worlds are.
 - **Self-sampling assumption**: reasoning as if you were a random pick among all observers. It goes further than the weak anthropic principle: we should expect a world that is typical for observers, not just one that allows them.
 
-## What it builds on
+### What it builds on
 
 - **Nick Bostrom**: the simulation argument (2003).
 - **Lee Smolin**: cosmological natural selection, universes tuned through reproduction (for black holes in his version).
