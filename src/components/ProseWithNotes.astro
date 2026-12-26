@@ -7,10 +7,14 @@ import Note from './Note.astro';
 
 interface Props {
   html: string;
+  /** The whole text, when `html` is only a part: notes may link to any heading in it. */
+  fullHtml?: string;
 }
 
+const { html: source, fullHtml = source } = Astro.props;
+
 // Splitting on a capture group gives [html, name, html, name, html, ...].
-const [first, ...rest] = Astro.props.html.split(/<!--\s*note:\s*([a-z0-9-]+)\s*-->/);
+const [first, ...rest] = source.split(/<!--\s*note:\s*([a-z0-9-]+)\s*-->/);
 
 const parts = [];
 for (let i = 0; i < rest.length; i += 2) {
@@ -19,7 +23,7 @@ for (let i = 0; i < rest.length; i += 2) {
   const note = await getEntry('notes', name);
   if (!note) throw new Error(`Note "${name}" not found: expected src/content/notes/${name}.md`);
   const { more } = note.data;
-  if (more && !Astro.props.html.includes(`id="${more}"`)) throw new Error(`Note "${name}": no heading "#${more}".`);
+  if (more && !fullHtml.includes(`id="${more}"`)) throw new Error(`Note "${name}": no heading "#${more}".`);
   if (!html.startsWith('<p>')) throw new Error(`Note "${name}" must be directly above a paragraph.`);
   const end = html.indexOf('</p>') + '</p>'.length;
   parts.push({ note, paragraph: html.slice(0, end), after: html.slice(end) });
