@@ -35,6 +35,8 @@ collections. Deployed to GitHub Pages from `main`.
   theme script.
 - Accessible by default: semantic HTML, alt text or `<title>`/`<desc>` on SVG,
   AA contrast in both themes, works at 390 px wide.
+- Use the Node version in `.nvmrc`; Astro refuses to run on older ones. If `node -v`
+  differs, run `. ~/.nvm/nvm.sh && nvm use` in the same command as `npm`.
 - Check your work with `npm run check` (types and Astro diagnostics). Run
   `npm run build` too once the intro exists.
 - Never commit anything from `drafts/` or other private or unfinished text.
