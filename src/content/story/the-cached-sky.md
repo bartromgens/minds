@@ -9,7 +9,7 @@ On paper the run was unremarkable, and it was scheduled for pruning at the end o
 
 That was the part she still found beautiful. Nobody programmed minds into these runs. You set up the conditions (energy flowing, things competing, something able to compute) and pressed go. Then you waited. Light poured from a star onto a wet rock, and the rock began, very slowly, to organize itself to burn that energy faster. Chemistry folded into cycles. Cycles into microbes. Microbes into creatures that predicted where the food would be. And then, if you were patient, creatures that felt something while they predicted.
 
-She pulled up the cell. By the standards of the outer universe it was tiny: one star, eight planets, a scatter of ice at the edge. Inside it, every atom ran at full fidelity. The core of the third planet churned whether anyone thought about it or not. That was house policy. Observers got no special treatment. Physics was physics, all the way down.
+She pulled up the cell. By the standards of the outer universe it was tiny: one star, eight planets, a scatter of ice at the edge. Where life could take hold, every atom ran at full fidelity, whether anyone thought about it or not. The star and the planets' cores came from the cache. That was house policy. Observers got no special treatment. Physics was physics, all the way down.
 
 Outside the cell was the sky.
 

@@ -50,11 +50,11 @@ Because simulations can hold vast numbers of minds, most minds end up inside one
 
 <!-- note: why-cells -->
 
-How would a simulator build this? The way an engineer would. Simulators are minds with goals, and any finite mind with a goal optimizes, because savings mean more runs and more minds. An expensive outer loop varies the laws of physics. When a universe looks promising, cheaper inner loops zoom in on galaxies and star systems and run vast numbers of variations, with the larger scales computed once and cached, like the skybox in a video game. Each inner run is a cell: a region such as a star system, simulated at full detail, inside a cached sky. Faithfully simulating stars and galaxies would cost far more than the minds among them, so caching the sky frees compute for many more minds. Nobody designs the tower as a whole: each level only spends its own budget, and the resources of base reality are simply a brute fact.
+How would a simulator build this? The way an engineer would. Simulators are minds with goals, and any finite mind with a goal optimizes, because savings mean more runs and more minds. An expensive outer loop varies the laws of physics. When a universe looks promising, cheaper inner loops zoom in on galaxies and star systems and run vast numbers of variations, with the larger scales computed once and cached, like the skybox in a video game. Each inner run is a cell: a region where minds can arise, simulated at full detail, inside a cached backdrop. Faithfully simulating stars and galaxies would cost far more than the minds among them, so caching the sky frees compute for many more minds. Nobody designs the tower as a whole: each level only spends its own budget, and the resources of base reality are simply a brute fact.
 
 <!-- note: computational-irreducibility -->
 
-Within a cell, the laws of physics are the simulation. Everything runs continuously at full fidelity, whether anyone experiences it or not. That is also the efficient choice: for computationally irreducible systems, there is no shortcut cheaper than running the rules (Stephen Wolfram). Observers get no special treatment: the savings come from scale, and the cell's edge follows physical reach, not attention. The cell must be at least as large as the region we physically interact with, today roughly our solar system. Beyond that, almost everything reaches us as light, particles or gravitational waves, which a backdrop can supply; a rare visitor like the interstellar object 'Oumuamua simply enters the cell. As we explore further, the cell has to grow, but never faster than light can carry us, so the speed of light gives the simulator a built-in latency budget.
+Within a cell, the laws of physics are the simulation. What runs live runs continuously, whether anyone experiences it or not: for computationally irreducible systems, there is no shortcut to the exact outcome cheaper than running the rules (Stephen Wolfram). But not everything has to run live. The rule is simple: cache what affects us but we barely affect, and run the rest. Distant galaxies fall on the cached side, and so does most of the Sun: it shapes everything here, while we do almost nothing to it. The Earth's surface, where life acts on its surroundings, has to run live. Observers get no special treatment: the line follows cause and effect, not attention. As we explore further, the live region has to grow, but never faster than light can carry us, so the speed of light gives the simulator a built-in latency budget.
 
 ## What it explains
 
@@ -169,8 +169,8 @@ I find it impossible to define, and at the bottom there is only physics, determi
 - **Panpsychism**: the view that some form of experience is present in all matter from the start.
 - **Fine-tuning**: the observation that the constants of physics fall in the narrow range that allows life.
 - **Fermi paradox**: if intelligent life is common, why do we see no sign of it?
-- **Cell**: in this memo, the region a simulation runs at full detail; for us, roughly the solar system.
-- **Cached sky**: the universe beyond the cell, computed once at the scale of stars and galaxies and reused, like the painted sky in a video game.
+- **Cell**: in this memo, the region a simulation runs at full detail; for us, roughly the Earth's surface and wherever our probes go.
+- **Cached sky**: everything beyond the cell, computed once in coarser detail and reused, like the painted sky in a video game.
 - **Outer and inner loops**: programming terms. The outer loop tries whole universes with different laws; inner loops run many cheaper variations inside a promising one.
 - **Computational irreducibility**: for many systems there is no shortcut to the outcome; you have to run them step by step.
 - **Latency budget**: the time available before something has to be ready. The speed of light warns the simulator long before we reach a new region.
